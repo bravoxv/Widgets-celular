@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Widget Loader</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; color: #fff; background-color: #121212; }
+        h1, h2 { color: #fff; }
+        input { width: calc(100% - 22px); padding: 10px; margin-bottom: 10px; border: 1px solid #333; background-color: #222; color: #fff; border-radius: 5px; }
+        button { width: 100%; padding: 10px; border: none; background-color: #007bff; color: #fff; border-radius: 5px; cursor: pointer; }
+        .help { margin-top: 30px; }
+        .help h2 { font-size: 16px; border-bottom: 1px solid #333; padding-bottom: 5px; }
+        .help a { display: block; margin-top: 10px; color: #007bff; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <h1>Widget Loader</h1>
+    <input type="url" id="widgetUrl" placeholder="Enter widget URL">
+    <button onclick="loadWidget()">Load Widget</button>
+
+    <div class="help">
+        <h2>Help</h2>
+        <p>Find widgets from these providers:</p>
+        <a href="https://streamelements.com/" target="_blank">StreamElements</a>
+        <a href="https://streamlabs.com/" target="_blank">Streamlabs</a>
+        <a href="https://botrix.live/" target="_blank">Botrix</a>
+    </div>
+
+    <script>
+        function loadWidget() {
+            const url = document.getElementById('widgetUrl').value;
+            if (url) {
+                window.location.href = url;
+            }
+        }
+    </script>
+</body>
+</html>
